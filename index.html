@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PULSE Fitness Club — Train Harder. Own Your Limits. | UI/UX Concept</title>
+<meta name="description" content="PULSE Fitness Club website UI/UX concept by Riyadreacts. Strength training, personal coaching and performance fitness.">
+
+<style>
+@font-face{font-family:Anton;src:url(assets/Anton.ttf) format("truetype")}
+@font-face{font-family:Inter;src:url(assets/Inter.ttf) format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;background:#101204;color:#161a05;overflow-x:hidden}
+a{text-decoration:none;color:inherit}img{display:block;max-width:100%}
+.hero{position:relative;min-height:100svh;background:radial-gradient(900px 600px at 18% 8%,#e6ff7a 0,transparent 55%),radial-gradient(800px 700px at 95% 90%,#9dc400 0,transparent 55%),linear-gradient(120deg,#d7fb3a,#bfe80f 55%,#a8d400);overflow:hidden;border-radius:0 0 28px 28px}
+.hero-photo{position:absolute;right:0;top:0;width:60%;height:100%;object-fit:cover;object-position:38% 18%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%);mask-image:linear-gradient(90deg,transparent 0,#000 26%)}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(190,232,15,.25),transparent 45%),linear-gradient(0deg,rgba(90,115,0,.28),transparent 42%)}
+nav{position:relative;z-index:5;display:flex;align-items:center;gap:28px;padding:26px 44px}
+.logo{font-family:Anton;font-size:30px;letter-spacing:.04em;line-height:.9}.logo small{display:block;font-family:Inter;font-size:9px;font-weight:800;letter-spacing:.34em}
+.logo i{font-style:normal}
+.menu{display:flex;gap:6px;margin-left:24px}.menu a{font-size:13px;font-weight:600;padding:9px 16px;border-radius:99px;border:1px solid rgba(20,26,5,.35);background:rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+.menu a.on{background:#fff;border-color:#fff}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:18px;font-weight:700;font-size:13px;color:#fff}
+.book{border:1.5px solid rgba(255,255,255,.7);border-radius:99px;padding:11px 20px;background:rgba(255,255,255,.92);color:#161a05}
+.hero-copy{position:relative;z-index:4;padding:4.5vh 44px 130px;max-width:820px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.28em;display:flex;align-items:center;gap:14px}.kicker:after{content:"";width:44px;height:2px;background:#161a05}
+h1{font-family:Anton;font-weight:400;color:#fff;font-size:clamp(58px,7.6vw,168px);line-height:.94;letter-spacing:.005em;margin:22px 0 26px;text-shadow:0 3px 24px rgba(80,100,0,.25)}
+.hero-sub{max-width:340px;font-size:14.5px;line-height:1.55;font-weight:500}
+.cta{display:inline-block;margin-top:26px;background:#fff;color:#161a05;font-weight:800;font-size:13px;letter-spacing:.08em;padding:17px 34px;border-radius:99px;box-shadow:0 14px 30px rgba(70,90,0,.3)}
+.side-list{position:absolute;z-index:4;right:44px;top:31%;color:#fff;font-family:Anton;font-size:19px;letter-spacing:.05em;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.side-list div{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.55)}.side-list div:first-child{border-top:none;padding-top:0}
+.side-list:before{content:"///";display:block;font-size:20px;margin-bottom:8px}
+.stats{position:absolute;z-index:4;right:44px;bottom:38px;display:flex;gap:14px}
+.stat{background:rgba(255,255,255,.94);border-radius:16px;padding:16px 20px;min-width:148px;box-shadow:0 16px 34px rgba(60,80,0,.28)}
+.stat b{font-size:34px;letter-spacing:-.02em}.stat span{display:block;font-size:11.5px;font-weight:600;color:#4a521f;margin-top:3px;line-height:1.35}
+.stat em{display:block;height:4px;width:34px;background:#bfe80f;border-radius:9px;margin:7px 0 2px}
+.concept-tag{position:absolute;z-index:5;left:44px;bottom:38px;font-size:10.5px;font-weight:800;letter-spacing:.22em;background:#161a05;color:#d7fb3a;padding:8px 14px;border-radius:99px}
+.marquee{background:#101204;color:#d7fb3a;font-family:Anton;font-size:26px;letter-spacing:.06em;padding:20px 0;white-space:nowrap;overflow:hidden}
+.marquee span{margin:0 26px}.marquee i{font-style:normal;color:#fff}
+section{padding:92px 44px;max-width:1280px;margin:auto}
+.sec-k{font-size:11px;font-weight:800;letter-spacing:.3em;color:#7d9b00}
+h2{font-family:Anton;font-weight:400;font-size:clamp(40px,5.4vw,68px);line-height:1.02;margin:14px 0 16px;color:#f4f7e8}
+.sec-p{color:#b9c09a;max-width:560px;line-height:1.65;font-size:15.5px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#1a1e0c;border:1px solid #2c3312;border-radius:22px;overflow:hidden;color:#eef2da}
+.card img{height:230px;width:100%;object-fit:cover}
+.card .in{padding:24px}.card h3{font-family:Anton;font-weight:400;font-size:25px;letter-spacing:.03em}
+.card p{color:#aeb68c;font-size:14px;line-height:1.6;margin:10px 0 18px}
+.price{font-size:26px;font-weight:800;color:#d7fb3a}.price small{font-size:12px;color:#aeb68c;font-weight:600}
+.card a.btn{display:inline-block;margin-top:16px;border:1.5px solid #d7fb3a;color:#d7fb3a;font-weight:700;font-size:13px;padding:11px 22px;border-radius:99px}
+.trainer img{height:340px;object-position:top}
+.trainer .role{color:#d7fb3a;font-size:12px;font-weight:800;letter-spacing:.18em;margin-top:6px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.plan{background:#f4f7e8;border-radius:24px;padding:34px 30px}
+.plan.hot{background:#c9f31d;transform:translateY(-12px);box-shadow:0 24px 50px rgba(160,200,0,.25)}
+.plan h3{font-family:Anton;font-weight:400;font-size:24px;letter-spacing:.04em}
+.plan .amt{font-size:48px;font-weight:800;letter-spacing:-.03em;margin:16px 0 4px}.plan .amt small{font-size:14px;font-weight:600}
+.plan ul{list-style:none;margin:20px 0 26px}.plan li{padding:9px 0;border-bottom:1px solid rgba(20,26,5,.14);font-size:14px;font-weight:600}
+.plan li:before{content:"✓ ";font-weight:800}
+.plan a{display:block;text-align:center;background:#161a05;color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;padding:16px;border-radius:99px}
+.badge{display:inline-block;background:#161a05;color:#d7fb3a;font-size:10px;font-weight:800;letter-spacing:.2em;padding:6px 12px;border-radius:99px;margin-bottom:14px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+form{background:#1a1e0c;border:1px solid #2c3312;border-radius:24px;padding:32px;display:grid;gap:14px}
+form label{font-size:11px;font-weight:800;letter-spacing:.18em;color:#aeb68c}
+input,select{width:100%;margin-top:7px;background:#101204;border:1px solid #394112;border-radius:12px;color:#fff;padding:14px;font:600 14px Inter}
+form button{background:#c9f31d;border:0;border-radius:99px;padding:17px;font:800 13px Inter;letter-spacing:.08em;cursor:pointer}
+.info{color:#dfe6c4;line-height:2;font-size:15px}.info b{color:#d7fb3a}
+footer{border-top:1px solid #2c3312;padding:36px 44px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:#8b945f;font-size:13px;max-width:1280px;margin:auto}
+@media(max-width:900px){.menu,.nav-right .soc{display:none}.side-list{display:none}.hero-photo{width:78%;opacity:.92}
+.hero-copy{padding:5vh 24px 190px}nav{padding:20px 24px}.stats{right:24px;left:24px;bottom:76px}.stat{flex:1;min-width:0}
+.concept-tag{left:24px;bottom:28px}section{padding:64px 24px}.grid3,.plans,.visit{grid-template-columns:1fr}.plan.hot{transform:none}}
+@media(max-width:480px){h1{font-size:54px}.kicker{letter-spacing:.18em;font-size:10.5px}.hero-sub{text-shadow:0 1px 10px rgba(200,243,29,.9)}.book{padding:9px 14px;font-size:12px}.logo{font-size:24px}.hero-sub{max-width:270px}}
+</style></head><body>
+<header class="hero">
+<img class="hero-photo" src="assets/hero.jpg" alt="Athlete training with a barbell at PULSE Fitness Club">
+<div class="hero-shade"></div>
+<nav><a class="logo" href="#"><i>///</i> PULSE<small>FITNESS CLUB</small></a>
+<div class="menu"><a class="on" href="#">Home</a><a href="#programs">Training</a><a href="#programs">Programs</a><a href="#membership">Membership</a></div>
+<div class="nav-right"><span class="soc">IG&nbsp;&nbsp;YT</span><a class="book" href="#book">Book a Consultation</a></div></nav>
+<div class="hero-copy"><p class="kicker">MEN'S FITNESS &amp; PERFORMANCE CLUB</p>
+<h1>TRAIN HARDER.<br>OWN YOUR<br>LIMITS.</h1>
+<p class="hero-sub">Train with purpose. Build lasting strength, improve performance, and become the strongest version of yourself.</p>
+<a class="cta" href="#book">START YOUR JOURNEY</a></div>
+<div class="side-list"><div>STRENGTH TRAINING</div><div>PERSONAL COACHING</div><div>PERFORMANCE FITNESS</div></div>
+<div class="stats"><div class="stat"><b>84%</b><em></em><span>Member Goal<br>Progress</span></div>
+<div class="stat"><b>93%</b><em></em><span>Member<br>Retention</span></div></div>
+<p class="concept-tag">UI/UX CONCEPT — BY RIYADREACTS</p>
+</header>
+<div class="marquee"><span>NO SHORTCUTS <i>///</i></span><span>STRENGTH <i>///</i></span><span>DISCIPLINE <i>///</i></span><span>RESULTS <i>///</i></span><span>NO SHORTCUTS <i>///</i></span><span>STRENGTH <i>///</i></span><span>DISCIPLINE <i>///</i></span><span>RESULTS <i>///</i></span></div>
+
+<section id="programs"><p class="sec-k">PROGRAMS</p><h2>PICK YOUR<br>WEAPON.</h2>
+<p class="sec-p">Structured programs for every level — coached, tracked and adjusted every week so progress never stalls.</p>
+<div class="grid3">
+<article class="card"><img src="assets/prog1.jpg" alt="Pull-up training"><div class="in"><h3>STRENGTH FOUNDATION</h3><p>12-week barbell program. Squat, press, deadlift — technique first, load second.</p><span class="price">$49<small> /month</small></span><br><a class="btn" href="#book">Join program</a></div></article>
+<article class="card"><img src="assets/prog2.jpg" alt="Barbell squat training"><div class="in"><h3>PERSONAL COACHING</h3><p>1-on-1 coaching, custom nutrition and weekly check-ins built around your goal.</p><span class="price">$149<small> /month</small></span><br><a class="btn" href="#book">Book a coach</a></div></article>
+<article class="card"><img src="assets/prog3.jpg" alt="Battle rope conditioning"><div class="in"><h3>PERFORMANCE ENGINE</h3><p>Conditioning, ropes and sled work for athletes who need speed and stamina.</p><span class="price">$69<small> /month</small></span><br><a class="btn" href="#book">Join program</a></div></article>
+</div></section>
+
+<section><p class="sec-k">COACHES</p><h2>TRAIN WITH<br>THE BEST.</h2>
+<div class="grid3">
+<article class="card trainer"><img src="assets/trainer1.jpg" alt="Coach Maya"><div class="in"><h3>MAYA RAHMAN</h3><p class="role">STRENGTH COACH</p><p>8 years coaching competitive lifters. Specialises in squat mechanics.</p></div></article>
+<article class="card trainer"><img src="assets/trainer2.jpg" alt="Coach Sara"><div class="in"><h3>SARA KHAN</h3><p class="role">CONDITIONING</p><p>Former sprinter. Builds engines that don't quit in the final round.</p></div></article>
+<article class="card trainer"><img src="assets/hero.jpg" alt="Coach Arif"><div class="in"><h3>ARIF HOSSAIN</h3><p class="role">HEAD COACH</p><p>Head of programming at PULSE. 500+ transformations coached.</p></div></article>
+</div></section>
+
+<section id="membership"><p class="sec-k">MEMBERSHIP</p><h2>SIMPLE PRICING.<br>NO LOCK-IN.</h2>
+<div class="plans">
+<div class="plan"><h3>STARTER</h3><p class="amt">$29<small>/month</small></p><ul><li>Full gym access</li><li>Locker room</li><li>1 group class / week</li></ul><a href="#book">START STARTER</a></div>
+<div class="plan hot"><span class="badge">MOST POPULAR</span><h3>PRO</h3><p class="amt">$59<small>/month</small></p><ul><li>Everything in Starter</li><li>Unlimited classes</li><li>Monthly body scan</li><li>Nutrition starter plan</li></ul><a href="#book">START PRO</a></div>
+<div class="plan"><h3>ELITE</h3><p class="amt">$119<small>/month</small></p><ul><li>Everything in Pro</li><li>4 PT sessions / month</li><li>Recovery zone access</li></ul><a href="#book">START ELITE</a></div>
+</div></section>
+
+<section id="book"><div class="visit"><div><p class="sec-k">BOOK A FREE SESSION</p><h2>YOUR FIRST<br>WORKOUT IS FREE.</h2>
+<p class="sec-p">Pick a slot and we confirm on WhatsApp within the hour. No card, no pressure — just train.</p>
+<p class="info" style="margin-top:26px"><b>Visit</b> — 12 Fitness Avenue, Dhaka<br><b>Hours</b> — Sat–Thu 6 AM–10 PM · Fri 8 AM–8 PM<br><b>WhatsApp</b> — tap the button after booking</p></div>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='REQUEST SENT ✓ WE CONFIRM ON WHATSAPP'">
+<div><label>YOUR NAME<input required placeholder="Full name"></label></div>
+<div><label>WHATSAPP NUMBER<input required placeholder="+880 ..."></label></div>
+<div><label>PROGRAM<select><option>Strength Foundation</option><option>Personal Coaching</option><option>Performance Engine</option><option>Just looking around</option></select></label></div>
+<div><label>PREFERRED TIME<select><option>Today — 6 PM</option><option>Tomorrow — 7 AM</option><option>Tomorrow — 6 PM</option></select></label></div>
+<button type="submit">BOOK MY FREE SESSION</button></form></div></section>
+
+<footer><span>/// PULSE FITNESS CLUB</span><span>UI/UX concept design by Riyadreacts — not a live business.</span><span>Photos: Unsplash</span></footer>
+</body></html>
